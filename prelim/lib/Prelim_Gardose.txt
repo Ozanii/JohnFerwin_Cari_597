@@ -1,0 +1,31 @@
+stack = []
+
+print("---Choose a number---")
+print("\n1)Push")
+print("\n2)pop")
+print("\n3)display")
+print("\n4)Exit")
+
+while True:
+    choices = int(input("Enter Your Choices (1-4): "))
+    
+    if choices == 1:
+        value = int(input("\nEnter The Value: "))
+        stack.append(value)
+        print(f"The Value you enter is: {value}.")
+        print(f"Pushing: {[stack]}")
+        continue   
+    elif choices == 2:
+        value = int(input("\nEnter The value to pop: "))
+        stack.pop(value)
+        print(f"The Value you pop is: {value}")
+        print(f"Popped: {stack}")
+        continue
+    elif choices == 3:
+        print(f"{stack}")
+        continue
+    elif choices == 4:
+        print("\nThank you")
+        break
+    else:
+        print("\nInvalid Not in Choices")   
