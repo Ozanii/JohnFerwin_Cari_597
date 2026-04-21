@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:modelhandler/screen/signup_screen.dart';
 
 class DashboardPage extends StatelessWidget {
   final String username;
